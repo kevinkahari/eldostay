@@ -1,0 +1,8 @@
+{
+  "name": "Eldoret Stay & Rent",
+  "description": "Premium rental and short-stay finder for Eldoret, Kenya. Features high-quality property listings, interactive maps, and direct host contact.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
